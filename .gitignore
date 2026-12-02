@@ -1,0 +1,20 @@
+@"
+# Downloaded data caches (large; re-created by step 5)
+*.npz
+
+# Generated figures, tables and logs
+results/
+
+# Python environments and caches
+.venv/
+venv/
+modis-fss/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Editor / OS files
+.vscode/
+.DS_Store
+Thumbs.db
+"@ | Set-Content -Encoding utf8 .gitignore
